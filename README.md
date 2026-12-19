@@ -6,7 +6,11 @@ Godot / GDScript · Steamworks · P2P Networking · Workshop UGC · Windows
 
 CardCraft Engineering is a Godot-based digital card game using Steam services for friend lobbies and matchmaking. This repository documents its networking, content management, persistence, localization, and release engineering through architecture notes, case studies, and standalone examples.
 
-**试玩 / Play:** [Steam 商店与 Demo / Steam Store & Demo](https://store.steampowered.com/app/4338300/)
+[**免费单人试玩 / Free solo demo**](https://store.steampowered.com/app/5107690/) · [游戏本体 / Full game](https://store.steampowered.com/app/4338300/) · [项目介绍 / Overview](https://kaiseriii.tech/projects/cardcraft/)
+
+在试玩版里画一张自己的卡牌、选择技能，再和 AI 对战。下方的联机与创意工坊案例来自完整版。
+
+Draw a card of your own, choose its skills and play against the AI in the demo. The networking and Workshop notes below cover the full game.
 
 ## 工程职责 / Engineering Work
 
